@@ -1,0 +1,1 @@
+This is Ecommerce project created to learn concepts of HTML, CSS
